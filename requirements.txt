@@ -1,0 +1,19 @@
+# ── VisionAssist — Raspberry Pi dependencies ─────────────────────────
+# PyTorch is installed by the Dockerfile BEFORE this file.
+# Do NOT add torch/torchvision here.
+
+# ML / CV — ultralytics 8.4+ required for YOLO11 (C3k2 block)
+ultralytics>=8.4.0
+opencv-python==4.9.0.80
+timm==0.9.16
+Pillow>=10.3.0
+numpy<2.0.0
+
+# TTS (offline — pyttsx3 uses espeak on Linux)
+pyttsx3==2.90
+
+# Config
+pydantic>=2.7.1
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.1
+PyYAML>=6.0

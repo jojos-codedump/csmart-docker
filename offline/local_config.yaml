@@ -1,0 +1,8 @@
+model_path: "models/yolo11n.pt"
+inference_resolution: 320
+target_fps: 1
+cooldown_seconds: 8
+distance_delta_m: 0.5
+verbosity: normal
+tts_mode: pyttsx3
+store_frames: false

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+*.env.local
+
+# Model weights — large binaries, downloaded at Docker build time
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Depth calibration (generated at runtime)
+models/metadata/depth_meta_calibrated.json
+
+# Torch hub cache
+.cache/
+torch_hub/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/

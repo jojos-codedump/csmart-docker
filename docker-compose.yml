@@ -1,0 +1,29 @@
+services:
+  visionassist:
+    build: .
+    privileged: true
+    network_mode: host
+
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+      - MODEL_PATH=models/yolo11n.pt
+      - TTS_MODE=pyttsx3
+      - DEPTH_MODE=monocular
+      - TORCH_HOME=/app/torch_hub
+      - QT_X11_NO_MITSHM=1
+
+    volumes:
+      # X11 socket — required for OpenCV GUI window
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      # Model weights (optional: persist across rebuilds)
+      - ./models:/app/models
+      # ALSA audio — required for pyttsx3 speech output
+      - /etc/asound.conf:/etc/asound.conf:ro
+
+    devices:
+      # USB camera
+      - /dev/video0:/dev/video0
+      # Sound devices
+      - /dev/snd:/dev/snd
+
+    restart: unless-stopped

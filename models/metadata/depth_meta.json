@@ -1,0 +1,5 @@
+{
+  "scale_factor": 1.0,
+  "calibrated": false,
+  "notes": "Default uncalibrated. Run scripts/calibrate_depth.py to compute an accurate scale factor."
+}

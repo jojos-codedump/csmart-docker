@@ -1,0 +1,8 @@
+{
+  "model_name": "yolo11n",
+  "format": "pt",
+  "classes": 80,
+  "input_size": 320,
+  "dataset": "COCO",
+  "notes": "YOLOv11 nano — optimised for Raspberry Pi 4/5 (ARM64 CPU inference)"
+}
